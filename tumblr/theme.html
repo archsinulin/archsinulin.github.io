@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  Custom Tumblr theme for sinulin.tumblr.com, styled like archsinulin.github.io.
+  Install: Tumblr > sinulin > Edit appearance > Edit theme > Edit HTML > paste this file > Update preview > Save.
+  The old theme can be restored any time from the same screen (keep a copy of it first).
+  The main portfolio lives on GitHub; Tumblr acts as a business card + archive that sends visitors there.
+-->
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{block:PostSummary}{PostSummary} · {/block:PostSummary}Максим Сінулін — архітектор</title>
+<meta name="description" content="{MetaDescription}">
+<link rel="canonical" href="https://archsinulin.github.io/">
+<link rel="shortcut icon" href="{Favicon}">
+
+<!-- Options shown in Tumblr's "Edit appearance" panel -->
+<meta name="if:Auto redirect to new site" content="0">
+<meta name="if:Show archive posts" content="1">
+<meta name="text:Portfolio URL" content="https://archsinulin.github.io/">
+
+{block:IfAutoRedirect}{block:IndexPage}
+<meta http-equiv="refresh" content="3; url={text:Portfolio URL}">
+{/block:IndexPage}{/block:IfAutoRedirect}
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+:root{--fg:#141414;--mut:#6e6e6e;--line:#e4e4e4;--bg:#fff;--pad:clamp(20px,4vw,56px)}
+body{font:15px/1.65 Montserrat,"Helvetica Neue",Arial,sans-serif;color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px;white-space:nowrap}
+.logo span{font-weight:300}
+.nav nav{display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end}
+.nav nav a{font-size:13px;color:var(--mut);white-space:nowrap}
+.nav nav a:hover{color:var(--fg)}
+.nav nav a.main{color:var(--fg);font-weight:600;border:1px solid var(--fg);border-radius:999px;padding:3px 12px;font-size:12px}
+.card{padding:clamp(56px,9vw,140px) var(--pad) clamp(40px,6vw,80px);border-bottom:1px solid var(--line)}
+.roles{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:18px}
+h1{font-size:clamp(36px,5vw,64px);font-weight:300;line-height:1.05;letter-spacing:-.02em;margin-bottom:24px}
+.lead{max-width:34em;color:#333;margin-bottom:28px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills a{font-size:12px;padding:7px 16px;border:1px solid var(--line);border-radius:999px}
+.pills a:hover{border-color:var(--fg)}
+.pills a.go{background:var(--fg);border-color:var(--fg);color:#fff;font-weight:500}
+.note{margin-top:18px;font-size:12px;color:var(--mut)}
+h2{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:24px}
+.archive{padding:clamp(40px,6vw,80px) var(--pad) 0}
+.posts{columns:3 320px;column-gap:clamp(12px,1.5vw,24px)}
+.post{break-inside:avoid;margin-bottom:clamp(12px,1.5vw,24px);background:#f6f6f6}
+.post img{width:100%}
+.post .body{padding:16px;font-size:14px}
+.post .body p{margin-bottom:10px}
+.post .body img{margin:6px 0}
+.post .body h1,.post .body h2{font-size:18px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--fg);margin:0 0 10px}
+.post .meta{display:block;padding:8px 16px 12px;font-size:11px;color:var(--mut)}
+.permalink .posts{columns:1;max-width:980px;margin:0 auto}
+.permalink .post{background:none}
+.pager{display:flex;justify-content:space-between;padding:24px var(--pad);font-size:13px}
+.pager a{border-bottom:1px solid var(--line)}
+footer{padding:64px var(--pad) 36px;font-size:12px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:640px){.nav{flex-direction:column;align-items:flex-start;gap:10px}.nav nav{justify-content:flex-start;gap:14px}}
+{CustomCSS}
+</style>
+</head>
+<body{block:PermalinkPage} class="permalink"{/block:PermalinkPage}>
+<header class="nav">
+  <a class="logo" href="/">Max <span>Sinulin</span></a>
+  <nav>
+    <a href="/info">Про мене</a>
+    <a href="/inmedia">У медіа</a>
+    <a href="/sketch">Скетчбук</a>
+    <a href="/contacts">Контакти</a>
+    <a class="main" href="{text:Portfolio URL}">Портфоліо →</a>
+  </nav>
+</header>
+
+{block:IndexPage}{block:IfNotPreviousPage}
+<section class="card">
+  <p class="roles">Провідний архітектор · R&amp;D · Менеджер проєктів</p>
+  <h1>Максим Сінулін</h1>
+  <p class="lead">Архітектурні концепції комерційної та житлової нерухомості: торгові центри, багатофункціональні комплекси, ритейл у житлових кварталах. Повне портфоліо з 52 проєктами тепер на новому сайті.</p>
+  <div class="pills">
+    <a class="go" href="{text:Portfolio URL}">Відкрити портфоліо</a>
+    <a href="{text:Portfolio URL}en/">English</a>
+    <a href="mailto:archsinulin@gmail.com">archsinulin@gmail.com</a>
+    <a href="https://www.linkedin.com/in/sinulin" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.behance.net/msinulin" target="_blank" rel="noopener">Behance</a>
+  </div>
+  {block:IfAutoRedirect}<p class="note">Переходимо на archsinulin.github.io за 3 секунди…</p>{/block:IfAutoRedirect}
+</section>
+{/block:IfNotPreviousPage}{/block:IndexPage}
+
+{block:IfShowArchivePosts}
+<section class="archive">
+  {block:IndexPage}<h2>Архів</h2>{/block:IndexPage}
+  <div class="posts">
+  {block:Posts}
+    <article class="post">
+      {block:Photo}<a href="{Permalink}"><img src="{PhotoURL-HighRes}" alt="{PhotoAlt}" loading="lazy"></a>{block:Caption}<div class="body">{Caption}</div>{/block:Caption}{/block:Photo}
+      {block:Photoset}{Photoset-700}{block:Caption}<div class="body">{Caption}</div>{/block:Caption}{/block:Photoset}
+      {block:Text}<div class="body">{block:Title}<h2>{Title}</h2>{/block:Title}{Body}</div>{/block:Text}
+      {block:Video}{Video-700}{block:Caption}<div class="body">{Caption}</div>{/block:Caption}{/block:Video}
+      {block:Link}<div class="body"><a href="{URL}">{Name}</a>{block:Description}{Description}{/block:Description}</div>{/block:Link}
+      {block:Answer}<div class="body"><p><b>{Asker}:</b> {Question}</p>{Answer}</div>{/block:Answer}
+      {block:IndexPage}<a class="meta" href="{Permalink}">{block:Date}{DayOfMonth}.{MonthNumberWithZero}.{Year}{/block:Date}</a>{/block:IndexPage}
+    </article>
+  {/block:Posts}
+  </div>
+</section>
+{block:Pagination}
+<nav class="pager">
+  <span>{block:PreviousPage}<a href="{PreviousPage}">← Новіші</a>{/block:PreviousPage}</span>
+  <span>{block:NextPage}<a href="{NextPage}">Старіші →</a>{/block:NextPage}</span>
+</nav>
+{/block:Pagination}
+{/block:IfShowArchivePosts}
+
+<footer>
+  <span>© Максим Сінулін</span>
+  <a href="{text:Portfolio URL}">archsinulin.github.io</a>
+</footer>
+</body>
+</html>
