@@ -60,7 +60,7 @@ h3:first-child{margin-top:0}
 .stats>div:first-child{border-left:0;padding-left:0}
 .stats>div:nth-child(2){--d:.1s}.stats>div:nth-child(3){--d:.2s}.stats>div:nth-child(4){--d:.3s}
 .stats b{display:block;font-size:clamp(44px,5.2vw,80px);font-weight:600;line-height:1;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums;margin-bottom:12px}
-.stats span{display:block;font-size:clamp(15px,1.25vw,18px);font-weight:500;line-height:1.35;color:#333}
+.stats>div>span{display:block;font-size:clamp(15px,1.25vw,18px);font-weight:500;line-height:1.35;color:#333}
 /* sections */
 .feat,.work{padding:clamp(56px,7vw,104px) var(--pad) 0}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:24px}
