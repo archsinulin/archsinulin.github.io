@@ -119,3 +119,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--fg);outline-offset:
 @media (max-width:720px){.cols,.contact{grid-template-columns:1fr}}
 @media (max-width:520px){.logo span{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.malls{columns:1}.cv li{grid-template-columns:1fr;gap:0}.nav nav a[href$="/"]:first-child{display:none}.nav nav{gap:14px}.nav nav a{font-size:12px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fade,.rv{opacity:1;transform:none}.ln>span{transform:none}}
+/* media */
+.media{padding:clamp(40px,5vw,72px) var(--pad) 0;max-width:1100px}
+.myear{display:grid;grid-template-columns:7em 1fr;gap:12px;margin-bottom:clamp(28px,3vw,44px)}
+.myear h3{font-size:clamp(22px,2.4vw,32px);font-weight:200;letter-spacing:-.02em;line-height:1.1}
+.mlist{list-style:none;border-top:1px solid var(--line)}
+.mlist li{display:grid;grid-template-columns:3.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mlist li>span{color:var(--mut);font-size:13px;padding-top:2px}
+.mlist .mt{display:block;font-size:16px;line-height:1.35;color:var(--fg)}
+.mlist .mt em{font-style:normal;color:var(--mut);transition:transform .25s;display:inline-block}
+.mlist .mt:hover em{transform:translate(2px,-2px);color:var(--fg)}
+.mlist i{display:block;font-style:normal;font-size:12px;color:var(--mut);margin-top:4px}
+.mlist small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
+.mlist small a{text-decoration:underline;text-underline-offset:2px}
+@media (max-width:720px){.myear{grid-template-columns:1fr;gap:4px}}
